@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../one"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "two"
+	}
+}
